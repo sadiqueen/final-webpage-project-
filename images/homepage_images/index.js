@@ -1,0 +1,1 @@
+export { default as homeSubHero } from "./home-sub-hero.webp";

@@ -1,0 +1,423 @@
+ 
+ .call-logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   padding: 70px;
+   align-items: center;
+   background-color: #292E36;
+}
+
+button {
+    color: #000;
+   background-color: #E1B168;
+   padding: 20px;
+   font-weight: bolder;
+}
+
+button:hover {
+    background-color: #555555;
+}
+
+.call{
+    background-color: #292E36;
+    border-color: #E1B168;
+    color:#ffff;
+    border-width: 2px;
+    border-style: solid;
+    padding: 20px;
+}
+
+.navbar {
+     background-color: #292E36;
+     justify-content: space-between;
+     text-align: center;
+    border-color: #555555;
+     display: flex;
+    flex-direction: row;
+   padding: 2px;
+   align-items: center;
+    border-width: 1px;
+    border-style: solid; 
+}
+
+.nav-links {
+    list-style: none;
+   display: flex;
+   gap: 5px;
+   font-weight: normal;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #ffff;
+    padding-left: 60px;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-links li a:hover {
+    color: #E1B168;
+}
+
+.icon-links {
+    list-style: none;
+   display: flex;
+   gap: 10px;
+}
+
+.icon-link:hover {
+ transform: scale(150%);
+}
+
+.icons{
+    padding-right: 100px;
+}
+
+.menu-line {
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    width: 170px;
+    margin-left: 35px;
+}
+
+
+.main-container {
+     background-color: #292E36;
+     height: 10vh;
+     color: #ffffff;
+     padding: 30px;
+     font-size: xx-large;
+     font-weight: bold;
+     font-family: serif;
+     padding-left: 530px;
+    align-items: center;
+}
+
+.flex-cont {
+    display: flex;
+    padding-top: 200px;
+    justify-content: center;
+}
+
+.cb-box {
+    margin-bottom: 50px;
+    color: #000;
+    width: 90%;
+    max-width: 500px;
+    justify-content: center;
+    padding: 50px;
+}
+
+.cb-img img {
+    width: 500px;
+    height: 480px;
+}
+
+.flex-stars {
+    display: flex;
+    gap: 10px;
+}
+
+.price {
+   font-weight: bold;
+   font-size: medium;
+}
+
+.span-color {
+    color: #555555;
+}
+
+.grid h1 {
+    font-size: xx-large;
+    
+}
+
+.select {
+    color: #E1B168;
+    font-size: medium;
+    padding: 1px 1px;
+    border: 1px solid #E1B168;
+    outline: #E1B168;
+}
+
+.select-flex {
+    display: flex;
+    gap: 20px;
+}
+
+.order-btn1 {
+    color:#E1B168;
+   background-color: #ffffff;
+   font-weight: lighter;
+    border-color: #E1B168;
+    border-width: 2px;
+    border-style: solid;
+   
+}
+
+.order-btn1:hover {
+    background-color: #555555;
+}
+
+.social-icons {
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.social-icons a img {
+    width: 50%;
+    filter: brightness(0) invert(0);
+    transition: tranform 0.3s;
+    padding: 5px 5px;
+}
+
+.icons:hover {
+    transform: scale(1.2);
+}
+
+.line {
+    width: 500px;
+    height: auto;
+}
+
+.span-col {
+    color: #E1B168;
+}
+
+.block {
+    display: grid;
+    line-height: 30px;
+    margin-top: 10px;
+}
+
+.span-txt {
+    gap: 20px;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.description-cont {
+    width: 1000px;
+    padding-left: 100px;
+    margin-bottom: 100px;
+}
+
+.description-cont img {
+    width: 1000px;
+    height: 0%;
+}
+
+.description-box {
+    display: flex;
+}
+
+.description-box h3 {
+  font-weight: bold;
+}
+
+.span-color1 {
+    color: #555555;
+    font-weight: lighter;
+    font-size: small;
+    margin-left: 50px;
+}
+
+.head-flex {
+    display: flex;
+    justify-content: space-between;
+    width: 1000px;
+    height: auto;
+}
+
+.head-flex h3 {
+    font-family: serif;
+    font-size: xx-large;
+}
+
+.order-btn2 {
+    color:#E1B168;
+   background-color: #ffffff;
+   font-weight: lighter;
+    border-color: #E1B168;
+    border-width: 2px;
+    border-style: solid;
+   
+}
+
+.order-btn2:hover {
+    background-color: #555555;
+}
+
+.flex-img {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+
+.card {
+    background-color: #555555;
+    color: #ffffff;
+    width: 300px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-cont {
+    padding: 15px;
+    text-align: left;
+}
+
+.card-cont h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.price {
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: flex; 
+       gap: 55px;
+}
+
+.price1 {
+    display: flex;
+}
+
+.span-color {
+    color: #bdb5b5;
+}
+
+.foot {
+    padding-top: 100px;
+}
+
+.footer-cont {
+    display: flex;
+    flex-direction: row;
+    background-color: #292E36;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 50px;
+    width: 1200px;
+}
+
+.ig-feed {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    font-weight: bold;
+    color: #fff8f5;
+    text-decoration: underline;
+}
+
+.footer img {
+    padding-left: 100px;
+}
+
+.footer-cont2 {
+    background-color: #292E36;
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    padding: 50px
+}
+
+.contact-b{
+color: #fff8f5;
+display: block;
+font-size: large;
+margin-right: 35px;
+}
+
+.contact-line {
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    width: 85px;
+}
+
+.call-span {
+    color: #E1B168;
+}
+
+.mailing-box {
+    justify-content: center;
+    align-items: center;
+    color: #fff8f5;
+    font-size: large;
+    display: block;
+}
+
+.mailing-list {
+    padding-left: 90px;
+    margin: 20px;
+}
+
+.email-box input {
+    padding-left: 10px;
+    border: 1px solid #fff8f5;
+    background: transparent;
+    color: #fff8f5;
+    font-size: 14px;
+   border-right: none;
+   margin-left: 50px;
+   padding: 10px;
+}
+
+.email-box-btn {
+     padding: 12px 40px;
+    background-color: #fff8f5;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: backround 0.3s ease;
+    font-size: 14px;
+}
+
+.email-box button{
+    margin-right: 80px;
+}
+
+.email-box-btn :hover {
+    color: #555555 ;
+    background-color: #E1B168;
+}
+
+.working-hrs {
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    width: 160px;
+}
+
+.copyright {
+    display: flex;
+    align-items: center;
+    background-color: #292E36;
+    width: 1280px;
+    color: #fff8f5;
+    gap: 10px;
+    padding: 10px;
+    font-size: medium;
+    justify-content: center;
+    border: 1px solid #fff8f5;
+}
+
+.copy-span {
+    color: #E1B168;
+}
+
+.style-guide {
+    margin-left: 200px;
+} 

@@ -1,0 +1,419 @@
+.call-logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   padding: 70px;
+   align-items: center;
+   background-color: #292E36;
+}
+
+button {
+    color: #000;
+   background-color: #E1B168;
+   padding: 20px;
+   font-weight: bolder;
+}
+
+button:hover {
+    background-color: #555555;
+}
+
+.call{
+    background-color: #292E36;
+    border-color: #E1B168;
+    color:#ffff;
+    border-width: 2px;
+    border-style: solid;
+    padding: 20px;
+}
+
+.navbar {
+     background-color: #292E36;
+     justify-content: space-between;
+     text-align: center;
+    border-color: #555555;
+     display: flex;
+    flex-direction: row;
+   padding: 2px;
+   align-items: center;
+    border-width: 1px;
+    border-style: solid; 
+}
+
+.nav-links {
+    list-style: none;
+   display: flex;
+   gap: 5px;
+   font-weight: normal;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #ffff;
+    padding-left: 60px;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-links li a:hover {
+    color: #E1B168;
+}
+
+.icon-links {
+    list-style: none;
+   display: flex;
+   gap: 10px;
+}
+
+.icon-link:hover {
+ transform: scale(150%);
+}
+
+.icons{
+    padding-right: 100px;
+}
+
+.menu-line {
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    width: 150px;
+    margin-left: 35px;
+}
+
+
+.main-container {
+     background-color: #292E36;
+     height: 10vh;
+     color: #ffffff;
+     padding: 30px;
+     font-size: xx-large;
+     font-weight: bold;
+     font-family: serif;
+     padding-left: 550px;
+    align-items: center;
+}
+
+.menu-container {
+    display: flex;
+    padding: 10px;
+    width: 1300px;
+    margin: 10px;
+}
+
+.offer-box {
+     width: 500px;
+     padding: 50px;
+     flex: 1;
+}
+
+
+.menu-img {
+  width: 400px;
+    height: 430px;
+    object-fit: cover;
+}
+
+
+.menu-container-img {
+    width: 50%;
+    height: 50%;
+}
+
+.starters-container {
+    flex: 2; 
+    width: 100px;
+}
+
+.starters {
+    padding-top: 20px;
+}
+
+.menu-section {
+    margin-bottom: 1px;
+    margin-top: 1px;
+}
+
+.menu-section h4 {
+font-size: 24px;
+margin-bottom: 10px;
+}
+
+
+.starter-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   padding: 10px 0;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.starter-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+.item-name {
+    font-weight: bold;
+    color: #000;
+    font-size: 20px;
+}
+
+.description {
+    margin-top: 4px;
+    font-size: 14px;
+    color: #555555;
+}
+
+.scallop-img {
+    padding-top: 40px;
+    margin-left: 50px;
+}
+
+.price {
+    font-weight: bold;
+    color: #555555;
+     padding-top: 40px;
+     margin-right: 50px;
+    
+}
+
+.see-more-btn {
+   color:#E1B168;
+   background-color: #fff;
+   padding: 10px 25px;
+   font-weight: lighter;
+    border-color: #E1B168;
+    border-width: 2px;
+    border-style: solid;
+    font-family: serif;
+    font-size: medium;
+    margin: 30px;
+    margin-left: 10px;
+}
+
+.see-more-btn:hover {
+    background-color: #292E36;
+    color: #E1B168;
+}
+
+.menu-sub {
+height: 300px;
+width: 1330px;
+overflow: hidden;
+position: relative;
+padding-bottom: 100px;
+}
+
+.menu-sub img {
+position: absolute;
+bottom: -500px;
+left: 0;
+width: 100%;
+height: auto;
+}
+
+.body-section {
+    background-image: url(./images/homepage_images/reservation-bg.webp);
+    height: 100vh;
+    width: 1300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    box-sizing: border-box;
+    background-position: center;
+    
+}
+
+.reserve-box {
+    background-color: rgba(65, 62, 62, 0.9);
+    padding-top: 100px;
+    border-radius: 10px;
+    color: #fff8f5;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    padding: 50px;
+}
+
+.reservation2 {
+   font-size: 14px;
+   letter-spacing: 2px;
+   color: #fff8f5;
+   margin-bottom: 10px;
+   border-top: 1px solid #E1B168;
+   border-bottom: 1px solid #E1B168;
+   width: 120px;
+   align-items: center;
+   margin-left: 180px;
+}
+
+.reserve-box h3 {
+    margin-bottom: 30px;
+    font-size: 26px;
+}
+
+.rsv-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.rsv-form input {
+    padding: 12px;
+    border: 1px solid #fff8f5;
+    background: transparent;
+    color: #fff8f5;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.rsv-form input::placeholder {
+    color: #fff8f5;
+}
+
+.reserve-box button{
+    padding: 12px 25px;
+    background-color: #fff8f5;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: backround 0.3s ease;
+}
+
+.rsv-btn:hover {
+    background-color: #555555;
+}
+
+.foot {
+    padding-top: 100px;
+}
+
+.footer-cont {
+    display: flex;
+    flex-direction: row;
+    background-color: #292E36;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 50px;
+    width: 1200px;
+}
+
+.ig-feed {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    font-weight: bold;
+    color: #fff8f5;
+    text-decoration: underline;
+}
+
+.footer img {
+    padding-left: 100px;
+}
+
+.footer-cont2 {
+    background-color: #292E36;
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    padding: 50px
+}
+
+.contact-b{
+color: #fff8f5;
+display: block;
+font-size: large;
+margin-right: 35px;
+}
+
+.contact-line {
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    width: 85px;
+}
+
+.call-span {
+    color: #E1B168;
+}
+
+.mailing-box {
+    justify-content: center;
+    align-items: center;
+    color: #fff8f5;
+    font-size: large;
+    display: block;
+}
+
+.mailing-list {
+    padding-left: 90px;
+    margin: 20px;
+}
+
+.email-box input {
+    padding-left: 10px;
+    border: 1px solid #fff8f5;
+    background: transparent;
+    color: #fff8f5;
+    font-size: 14px;
+   border-right: none;
+   margin-left: 50px;
+   padding: 10px;
+}
+
+.email-box-btn {
+     padding: 12px 40px;
+    background-color: #fff8f5;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: backround 0.3s ease;
+    font-size: 14px;
+}
+
+.email-box button{
+    margin-right: 80px;
+}
+
+.email-box-btn :hover {
+    color: #555555 ;
+    background-color: #E1B168;
+}
+
+.working-hrs {
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+    width: 160px;
+}
+
+.copyright {
+    display: flex;
+    align-items: center;
+    background-color: #292E36;
+    width: 1280px;
+    color: #fff8f5;
+    gap: 10px;
+    padding: 10px;
+    font-size: medium;
+    justify-content: center;
+    border: 1px solid #fff8f5;
+}
+
+.copy-span {
+    color: #E1B168;
+}
+
+.style-guide {
+    margin-left: 200px;
+} 
